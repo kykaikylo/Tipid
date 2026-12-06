@@ -84,8 +84,11 @@
 
     private void linklblsignup_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
     {
-
-    }
+        Form2 signUpForm = new Form2();
+        signUpForm.FormClosed += (s, args) => this.Close();
+        signUpForm.Show();
+        this.Hide();
+        }
 
     private void lblbycontinuing_Click(object sender, EventArgs e)
     {
