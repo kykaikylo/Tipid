@@ -673,6 +673,7 @@
             Controls.Add(pictureboxlogo);
             Name = "Form3";
             Text = "Form3";
+            Load += Form3_Load;
             ((System.ComponentModel.ISupportInitialize)pictureboxlogo).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureboxbrandname).EndInit();
             panelwhite.ResumeLayout(false);
