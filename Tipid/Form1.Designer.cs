@@ -30,11 +30,15 @@
         {
             pictureboxlogo = new PictureBox();
             panelwhite = new Panel();
+<<<<<<< Updated upstream
             lblprivacypolicy = new Label();
             lbland = new Label();
             lbltermsofuse = new Label();
             linklblsignup = new LinkLabel();
             lblbycontinuing = new Label();
+=======
+            linklblsignup = new LinkLabel();
+>>>>>>> Stashed changes
             lbldonthaveacc = new Label();
             lblline2 = new Label();
             lblforgot = new LinkLabel();
@@ -49,12 +53,30 @@
             lblwelcome = new Label();
             lbldescription = new Label();
             lblletsmake = new Label();
+<<<<<<< Updated upstream
+=======
+            label1 = new Label();
+>>>>>>> Stashed changes
             ((System.ComponentModel.ISupportInitialize)pictureboxlogo).BeginInit();
             panelwhite.SuspendLayout();
             SuspendLayout();
             // 
+<<<<<<< Updated upstream
             // pictureboxlogo
             // 
+=======
+            // button1
+            // 
+            button1.Location = new Point(246, 273);
+            button1.Name = "button1";
+            button1.Size = new Size(231, 29);
+            button1.TabIndex = 0;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
+            // 
+            // pictureboxlogo
+            // 
+>>>>>>> Stashed changes
             pictureboxlogo.Location = new Point(12, 12);
             pictureboxlogo.Name = "pictureboxlogo";
             pictureboxlogo.Size = new Size(70, 54);
@@ -87,6 +109,7 @@
             panelwhite.TabIndex = 2;
             panelwhite.Paint += panelwhite_Paint;
             // 
+<<<<<<< Updated upstream
             // lblprivacypolicy
             // 
             lblprivacypolicy.AutoSize = true;
@@ -123,12 +146,18 @@
             lbltermsofuse.Text = "Terms of Use";
             lbltermsofuse.Click += lbltermsofuse_Click;
             // 
+=======
+>>>>>>> Stashed changes
             // linklblsignup
             // 
             linklblsignup.AutoSize = true;
             linklblsignup.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
             linklblsignup.LinkColor = Color.DeepSkyBlue;
+<<<<<<< Updated upstream
             linklblsignup.Location = new Point(261, 427);
+=======
+            linklblsignup.Location = new Point(261, 430);
+>>>>>>> Stashed changes
             linklblsignup.Name = "linklblsignup";
             linklblsignup.Size = new Size(52, 17);
             linklblsignup.TabIndex = 12;
@@ -136,6 +165,7 @@
             linklblsignup.Text = "Sign up";
             linklblsignup.LinkClicked += linklblsignup_LinkClicked;
             // 
+<<<<<<< Updated upstream
             // lblbycontinuing
             // 
             lblbycontinuing.AutoSize = true;
@@ -148,12 +178,18 @@
             lblbycontinuing.Text = "By continuing, you agree to Tipid's";
             lblbycontinuing.Click += lblbycontinuing_Click;
             // 
+=======
+>>>>>>> Stashed changes
             // lbldonthaveacc
             // 
             lbldonthaveacc.AutoSize = true;
             lbldonthaveacc.Font = new Font("Segoe UI Semibold", 7.8F, FontStyle.Bold, GraphicsUnit.Point);
             lbldonthaveacc.ForeColor = SystemColors.ControlDark;
+<<<<<<< Updated upstream
             lbldonthaveacc.Location = new Point(112, 427);
+=======
+            lbldonthaveacc.Location = new Point(112, 430);
+>>>>>>> Stashed changes
             lbldonthaveacc.Name = "lbldonthaveacc";
             lbldonthaveacc.Size = new Size(150, 17);
             lbldonthaveacc.TabIndex = 11;
@@ -309,12 +345,32 @@
             lblletsmake.Text = "Let's make every peso count!";
             lblletsmake.Click += lblletsmake_Click;
             // 
+<<<<<<< Updated upstream
+=======
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(0, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(50, 20);
+            label1.TabIndex = 6;
+            label1.Text = "label1";
+            // 
+>>>>>>> Stashed changes
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+<<<<<<< Updated upstream
             BackColor = Color.PeachPuff;
             ClientSize = new Size(1097, 691);
+=======
+            BackColor = Color.FromArgb(255, 192, 128);
+            BackgroundImageLayout = ImageLayout.Center;
+            ClientSize = new Size(1038, 691);
+            Controls.Add(button1);
+            Controls.Add(label1);
+>>>>>>> Stashed changes
             Controls.Add(lblletsmake);
             Controls.Add(lbldescription);
             Controls.Add(lblwelcome);
