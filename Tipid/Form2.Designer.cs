@@ -50,7 +50,9 @@
             txtname = new TextBox();
             lblname = new Label();
             lblcreateaccount = new Label();
+            pictureboxlogo = new PictureBox();
             panelwhite2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureboxlogo).BeginInit();
             SuspendLayout();
             // 
             // panelwhite2
@@ -331,17 +333,27 @@
             lblcreateaccount.Text = "Create an Account";
             lblcreateaccount.Click += lblcreateaccount_Click;
             // 
+            // pictureboxlogo
+            // 
+            pictureboxlogo.Location = new Point(22, 21);
+            pictureboxlogo.Name = "pictureboxlogo";
+            pictureboxlogo.Size = new Size(70, 54);
+            pictureboxlogo.TabIndex = 2;
+            pictureboxlogo.TabStop = false;
+            // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.PeachPuff;
             ClientSize = new Size(1099, 682);
+            Controls.Add(pictureboxlogo);
             Controls.Add(panelwhite2);
             Name = "Form2";
             Text = "Form2";
             panelwhite2.ResumeLayout(false);
             panelwhite2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureboxlogo).EndInit();
             ResumeLayout(false);
         }
 
@@ -369,5 +381,6 @@
         private Label lbltermsofuse;
         private Label lbland;
         private Label lblprivacypolicy;
+        private PictureBox pictureboxlogo;
     }
 }
