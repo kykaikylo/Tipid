@@ -21,5 +21,70 @@ namespace Tipid
         {
 
         }
+
+        private void panel7_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void lblspendingbreakdown_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel12_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void label16_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label15_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblartworkdate_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblmayniladprice_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblmeralco_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblbalance_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblrecenttransactions_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblstarbuckscafe_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label32_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
