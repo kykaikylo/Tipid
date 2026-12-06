@@ -28,9 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
             pictureboxlogo = new PictureBox();
             panelwhite = new Panel();
+            lblprivacypolicy = new Label();
+            lbland = new Label();
+            lbltermsofuse = new Label();
+            linklblsignup = new LinkLabel();
+            lblbycontinuing = new Label();
+            lbldonthaveacc = new Label();
+            lblline2 = new Label();
             lblforgot = new LinkLabel();
             lblline1 = new Label();
             lblcontinuewith = new Label();
@@ -43,23 +49,12 @@
             lblwelcome = new Label();
             lbldescription = new Label();
             lblletsmake = new Label();
-            label1 = new Label();
-            lblline2 = new Label();
-            lbldonthaveacc = new Label();
-            linklblsignup = new LinkLabel();
             ((System.ComponentModel.ISupportInitialize)pictureboxlogo).BeginInit();
             panelwhite.SuspendLayout();
             SuspendLayout();
             // 
-            // button1
             // pictureboxlogo
             // 
-            button1.Location = new Point(246, 273);
-            button1.Name = "button1";
-            button1.Size = new Size(231, 29);
-            button1.TabIndex = 0;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
             pictureboxlogo.Location = new Point(12, 12);
             pictureboxlogo.Name = "pictureboxlogo";
             pictureboxlogo.Size = new Size(70, 54);
@@ -70,7 +65,11 @@
             // panelwhite
             // 
             panelwhite.BackColor = SystemColors.ControlLightLight;
+            panelwhite.Controls.Add(lblprivacypolicy);
+            panelwhite.Controls.Add(lbland);
+            panelwhite.Controls.Add(lbltermsofuse);
             panelwhite.Controls.Add(linklblsignup);
+            panelwhite.Controls.Add(lblbycontinuing);
             panelwhite.Controls.Add(lbldonthaveacc);
             panelwhite.Controls.Add(lblline2);
             panelwhite.Controls.Add(lblforgot);
@@ -82,11 +81,95 @@
             panelwhite.Controls.Add(txtusername);
             panelwhite.Controls.Add(lblusername);
             panelwhite.Controls.Add(lbllogin);
-            panelwhite.Location = new Point(585, 58);
+            panelwhite.Location = new Point(618, 58);
             panelwhite.Name = "panelwhite";
-            panelwhite.Size = new Size(403, 556);
+            panelwhite.Size = new Size(419, 556);
             panelwhite.TabIndex = 2;
             panelwhite.Paint += panelwhite_Paint;
+            // 
+            // lblprivacypolicy
+            // 
+            lblprivacypolicy.AutoSize = true;
+            lblprivacypolicy.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Underline, GraphicsUnit.Point);
+            lblprivacypolicy.ForeColor = SystemColors.ActiveCaptionText;
+            lblprivacypolicy.Location = new Point(226, 486);
+            lblprivacypolicy.Name = "lblprivacypolicy";
+            lblprivacypolicy.Size = new Size(103, 20);
+            lblprivacypolicy.TabIndex = 15;
+            lblprivacypolicy.Text = "Privacy Policy";
+            lblprivacypolicy.Click += lblprivacypolicy_Click;
+            // 
+            // lbland
+            // 
+            lbland.AutoSize = true;
+            lbland.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lbland.ForeColor = SystemColors.ControlDark;
+            lbland.Location = new Point(195, 486);
+            lbland.Name = "lbland";
+            lbland.Size = new Size(35, 20);
+            lbland.TabIndex = 14;
+            lbland.Text = "and";
+            lbland.Click += lbland_Click;
+            // 
+            // lbltermsofuse
+            // 
+            lbltermsofuse.AutoSize = true;
+            lbltermsofuse.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Underline, GraphicsUnit.Point);
+            lbltermsofuse.ForeColor = SystemColors.ActiveCaptionText;
+            lbltermsofuse.Location = new Point(102, 486);
+            lbltermsofuse.Name = "lbltermsofuse";
+            lbltermsofuse.Size = new Size(96, 20);
+            lbltermsofuse.TabIndex = 13;
+            lbltermsofuse.Text = "Terms of Use";
+            lbltermsofuse.Click += lbltermsofuse_Click;
+            // 
+            // linklblsignup
+            // 
+            linklblsignup.AutoSize = true;
+            linklblsignup.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            linklblsignup.LinkColor = Color.DeepSkyBlue;
+            linklblsignup.Location = new Point(261, 427);
+            linklblsignup.Name = "linklblsignup";
+            linklblsignup.Size = new Size(52, 17);
+            linklblsignup.TabIndex = 12;
+            linklblsignup.TabStop = true;
+            linklblsignup.Text = "Sign up";
+            linklblsignup.LinkClicked += linklblsignup_LinkClicked;
+            // 
+            // lblbycontinuing
+            // 
+            lblbycontinuing.AutoSize = true;
+            lblbycontinuing.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblbycontinuing.ForeColor = SystemColors.ControlDark;
+            lblbycontinuing.Location = new Point(93, 466);
+            lblbycontinuing.Name = "lblbycontinuing";
+            lblbycontinuing.Size = new Size(246, 20);
+            lblbycontinuing.TabIndex = 6;
+            lblbycontinuing.Text = "By continuing, you agree to Tipid's";
+            lblbycontinuing.Click += lblbycontinuing_Click;
+            // 
+            // lbldonthaveacc
+            // 
+            lbldonthaveacc.AutoSize = true;
+            lbldonthaveacc.Font = new Font("Segoe UI Semibold", 7.8F, FontStyle.Bold, GraphicsUnit.Point);
+            lbldonthaveacc.ForeColor = SystemColors.ControlDark;
+            lbldonthaveacc.Location = new Point(112, 427);
+            lbldonthaveacc.Name = "lbldonthaveacc";
+            lbldonthaveacc.Size = new Size(150, 17);
+            lbldonthaveacc.TabIndex = 11;
+            lbldonthaveacc.Text = "Don't have an account?";
+            lbldonthaveacc.Click += lbldonthaveacc_Click;
+            // 
+            // lblline2
+            // 
+            lblline2.AutoSize = true;
+            lblline2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblline2.Location = new Point(242, 305);
+            lblline2.Name = "lblline2";
+            lblline2.Size = new Size(129, 20);
+            lblline2.TabIndex = 10;
+            lblline2.Text = "____________________";
+            lblline2.Click += lblline2_Click;
             // 
             // lblforgot
             // 
@@ -141,7 +224,7 @@
             // 
             txtpassword.BackColor = SystemColors.ButtonFace;
             txtpassword.BorderStyle = BorderStyle.FixedSingle;
-            txtpassword.Location = new Point(35, 195);
+            txtpassword.Location = new Point(35, 197);
             txtpassword.Name = "txtpassword";
             txtpassword.Size = new Size(336, 27);
             txtpassword.TabIndex = 4;
@@ -162,10 +245,12 @@
             // 
             txtusername.BackColor = SystemColors.ButtonFace;
             txtusername.BorderStyle = BorderStyle.FixedSingle;
+            txtusername.Font = new Font("Segoe UI", 9F, FontStyle.Italic, GraphicsUnit.Point);
             txtusername.Location = new Point(34, 125);
             txtusername.Name = "txtusername";
             txtusername.Size = new Size(336, 27);
             txtusername.TabIndex = 2;
+            txtusername.Text = "Juan Dela Cruz";
             txtusername.TextChanged += txtusername_TextChanged;
             // 
             // lblusername
@@ -205,79 +290,31 @@
             // lbldescription
             // 
             lbldescription.AutoSize = true;
-            lbldescription.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point);
-            lbldescription.Location = new Point(-362, 659);
+            lbldescription.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lbldescription.Location = new Point(37, 232);
             lbldescription.Name = "lbldescription";
-            lbldescription.Size = new Size(1306, 23);
+            lbldescription.Size = new Size(462, 112);
             lbldescription.TabIndex = 4;
-            lbldescription.Text = "Your personal financial management companion! Track your expenses, manage your budget, monitor your savings, and make smarter financial decisions—all in one place.";
+            lbldescription.Text = "Your personal financial management companion! \r\nTrack your expenses, manage your budget, monitor \r\nyour savings, and make smarter financial decisions\r\n—all in one place.";
             lbldescription.Click += lbldescription_Click;
             // 
             // lblletsmake
             // 
             lblletsmake.AutoSize = true;
-            lblletsmake.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point);
-            lblletsmake.Location = new Point(37, 305);
+            lblletsmake.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            lblletsmake.Location = new Point(37, 360);
             lblletsmake.Name = "lblletsmake";
-            lblletsmake.Size = new Size(242, 23);
+            lblletsmake.Size = new Size(288, 28);
             lblletsmake.TabIndex = 5;
             lblletsmake.Text = "Let's make every peso count!";
             lblletsmake.Click += lblletsmake_Click;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(0, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(50, 20);
-            label1.TabIndex = 6;
-            label1.Text = "label1";
-            // 
-            // lblline2
-            // 
-            lblline2.AutoSize = true;
-            lblline2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
-            lblline2.Location = new Point(242, 305);
-            lblline2.Name = "lblline2";
-            lblline2.Size = new Size(129, 20);
-            lblline2.TabIndex = 10;
-            lblline2.Text = "____________________";
-            lblline2.Click += lblline2_Click;
-            // 
-            // lbldonthaveacc
-            // 
-            lbldonthaveacc.AutoSize = true;
-            lbldonthaveacc.Font = new Font("Segoe UI Semibold", 7.8F, FontStyle.Bold, GraphicsUnit.Point);
-            lbldonthaveacc.ForeColor = SystemColors.ControlDark;
-            lbldonthaveacc.Location = new Point(112, 430);
-            lbldonthaveacc.Name = "lbldonthaveacc";
-            lbldonthaveacc.Size = new Size(150, 17);
-            lbldonthaveacc.TabIndex = 11;
-            lbldonthaveacc.Text = "Don't have an account?";
-            lbldonthaveacc.Click += lbldonthaveacc_Click;
-            // 
-            // linklblsignup
-            // 
-            linklblsignup.AutoSize = true;
-            linklblsignup.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
-            linklblsignup.LinkColor = Color.DeepSkyBlue;
-            linklblsignup.Location = new Point(261, 430);
-            linklblsignup.Name = "linklblsignup";
-            linklblsignup.Size = new Size(52, 17);
-            linklblsignup.TabIndex = 12;
-            linklblsignup.TabStop = true;
-            linklblsignup.Text = "Sign up";
-            linklblsignup.LinkClicked += linklblsignup_LinkClicked;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(button1);
             BackColor = Color.PeachPuff;
-            ClientSize = new Size(1038, 691);
-            Controls.Add(label1);
+            ClientSize = new Size(1097, 691);
             Controls.Add(lblletsmake);
             Controls.Add(lbldescription);
             Controls.Add(lblwelcome);
@@ -285,6 +322,7 @@
             Controls.Add(pictureboxlogo);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureboxlogo).EndInit();
             panelwhite.ResumeLayout(false);
             panelwhite.PerformLayout();
@@ -293,8 +331,6 @@
         }
 
         #endregion
-
-        private Button button1;
         private PictureBox pictureboxlogo;
         private Panel panelwhite;
         private Label lblwelcome;
@@ -308,10 +344,13 @@
         private Button btnlogin;
         private Label lblline1;
         private Label lblcontinuewith;
-        private Label label1;
+        private Label lblbycontinuing;
         private LinkLabel lblforgot;
         private Label lblline2;
         private Label lbldonthaveacc;
         private LinkLabel linklblsignup;
+        private Label lbland;
+        private Label lbltermsofuse;
+        private Label lblprivacypolicy;
     }
 }

@@ -1,0 +1,373 @@
+﻿namespace Tipid
+{
+    partial class Form2
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            panelwhite2 = new Panel();
+            lblprivacypolicy = new Label();
+            lbland = new Label();
+            lbltermsofuse = new Label();
+            lblbycontinuing = new Label();
+            linklbllogin = new LinkLabel();
+            lblhaveanacc = new Label();
+            lblline2 = new Label();
+            lblline1 = new Label();
+            lblcontinuewith = new Label();
+            btnsignin = new Button();
+            txtpassword = new TextBox();
+            lblpassword = new Label();
+            txtyear = new TextBox();
+            txtdate = new TextBox();
+            txtmonth = new TextBox();
+            lblbirthdate = new Label();
+            txtgmail = new TextBox();
+            lblgmail = new Label();
+            txtname = new TextBox();
+            lblname = new Label();
+            lblcreateaccount = new Label();
+            panelwhite2.SuspendLayout();
+            SuspendLayout();
+            // 
+            // panelwhite2
+            // 
+            panelwhite2.BackColor = SystemColors.ButtonHighlight;
+            panelwhite2.Controls.Add(lblprivacypolicy);
+            panelwhite2.Controls.Add(lbland);
+            panelwhite2.Controls.Add(lbltermsofuse);
+            panelwhite2.Controls.Add(lblbycontinuing);
+            panelwhite2.Controls.Add(linklbllogin);
+            panelwhite2.Controls.Add(lblhaveanacc);
+            panelwhite2.Controls.Add(lblline2);
+            panelwhite2.Controls.Add(lblline1);
+            panelwhite2.Controls.Add(lblcontinuewith);
+            panelwhite2.Controls.Add(btnsignin);
+            panelwhite2.Controls.Add(txtpassword);
+            panelwhite2.Controls.Add(lblpassword);
+            panelwhite2.Controls.Add(txtyear);
+            panelwhite2.Controls.Add(txtdate);
+            panelwhite2.Controls.Add(txtmonth);
+            panelwhite2.Controls.Add(lblbirthdate);
+            panelwhite2.Controls.Add(txtgmail);
+            panelwhite2.Controls.Add(lblgmail);
+            panelwhite2.Controls.Add(txtname);
+            panelwhite2.Controls.Add(lblname);
+            panelwhite2.Controls.Add(lblcreateaccount);
+            panelwhite2.Location = new Point(357, 49);
+            panelwhite2.Name = "panelwhite2";
+            panelwhite2.Size = new Size(403, 614);
+            panelwhite2.TabIndex = 0;
+            panelwhite2.Paint += panelwhite2_Paint;
+            // 
+            // lblprivacypolicy
+            // 
+            lblprivacypolicy.AutoSize = true;
+            lblprivacypolicy.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Underline, GraphicsUnit.Point);
+            lblprivacypolicy.ForeColor = SystemColors.ActiveCaptionText;
+            lblprivacypolicy.Location = new Point(211, 567);
+            lblprivacypolicy.Name = "lblprivacypolicy";
+            lblprivacypolicy.Size = new Size(103, 20);
+            lblprivacypolicy.TabIndex = 20;
+            lblprivacypolicy.Text = "Privacy Policy";
+            // 
+            // lbland
+            // 
+            lbland.AutoSize = true;
+            lbland.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lbland.ForeColor = SystemColors.ControlDark;
+            lbland.Location = new Point(178, 568);
+            lbland.Name = "lbland";
+            lbland.Size = new Size(35, 20);
+            lbland.TabIndex = 19;
+            lbland.Text = "and";
+            // 
+            // lbltermsofuse
+            // 
+            lbltermsofuse.AutoSize = true;
+            lbltermsofuse.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Underline, GraphicsUnit.Point);
+            lbltermsofuse.ForeColor = SystemColors.ActiveCaptionText;
+            lbltermsofuse.Location = new Point(86, 567);
+            lbltermsofuse.Name = "lbltermsofuse";
+            lbltermsofuse.Size = new Size(96, 20);
+            lbltermsofuse.TabIndex = 18;
+            lbltermsofuse.Text = "Terms of Use";
+            // 
+            // lblbycontinuing
+            // 
+            lblbycontinuing.AutoSize = true;
+            lblbycontinuing.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblbycontinuing.ForeColor = SystemColors.ControlDark;
+            lblbycontinuing.Location = new Point(75, 547);
+            lblbycontinuing.Name = "lblbycontinuing";
+            lblbycontinuing.Size = new Size(246, 20);
+            lblbycontinuing.TabIndex = 17;
+            lblbycontinuing.Text = "By continuing, you agree to Tipid's";
+            // 
+            // linklbllogin
+            // 
+            linklbllogin.AutoSize = true;
+            linklbllogin.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            linklbllogin.LinkColor = Color.DeepSkyBlue;
+            linklbllogin.Location = new Point(227, 511);
+            linklbllogin.Name = "linklbllogin";
+            linklbllogin.Size = new Size(44, 17);
+            linklbllogin.TabIndex = 16;
+            linklbllogin.TabStop = true;
+            linklbllogin.Text = "Log in";
+            linklbllogin.LinkClicked += linklbllogin_LinkClicked;
+            // 
+            // lblhaveanacc
+            // 
+            lblhaveanacc.AutoSize = true;
+            lblhaveanacc.Font = new Font("Segoe UI Semibold", 7.8F, FontStyle.Bold, GraphicsUnit.Point);
+            lblhaveanacc.ForeColor = SystemColors.ControlDark;
+            lblhaveanacc.Location = new Point(106, 511);
+            lblhaveanacc.Name = "lblhaveanacc";
+            lblhaveanacc.Size = new Size(124, 17);
+            lblhaveanacc.TabIndex = 15;
+            lblhaveanacc.Text = "Have and account?";
+            lblhaveanacc.Click += lblhaveanacc_Click;
+            // 
+            // lblline2
+            // 
+            lblline2.AutoSize = true;
+            lblline2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblline2.Location = new Point(241, 397);
+            lblline2.Name = "lblline2";
+            lblline2.Size = new Size(129, 20);
+            lblline2.TabIndex = 14;
+            lblline2.Text = "____________________";
+            lblline2.Click += lblline2_Click;
+            // 
+            // lblline1
+            // 
+            lblline1.AutoSize = true;
+            lblline1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblline1.Location = new Point(33, 397);
+            lblline1.Name = "lblline1";
+            lblline1.Size = new Size(129, 20);
+            lblline1.TabIndex = 13;
+            lblline1.Text = "____________________";
+            lblline1.Click += lblline1_Click;
+            // 
+            // lblcontinuewith
+            // 
+            lblcontinuewith.AutoSize = true;
+            lblcontinuewith.Font = new Font("Segoe UI Semibold", 6F, FontStyle.Bold, GraphicsUnit.Point);
+            lblcontinuewith.ForeColor = SystemColors.ControlDark;
+            lblcontinuewith.Location = new Point(160, 407);
+            lblcontinuewith.Name = "lblcontinuewith";
+            lblcontinuewith.Size = new Size(83, 12);
+            lblcontinuewith.TabIndex = 12;
+            lblcontinuewith.Text = "or continue with";
+            lblcontinuewith.Click += lblcontinuewith_Click;
+            // 
+            // btnsignin
+            // 
+            btnsignin.BackColor = SystemColors.ActiveCaptionText;
+            btnsignin.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            btnsignin.ForeColor = SystemColors.ControlLightLight;
+            btnsignin.Location = new Point(112, 351);
+            btnsignin.Name = "btnsignin";
+            btnsignin.Size = new Size(172, 38);
+            btnsignin.TabIndex = 11;
+            btnsignin.Text = "Sign In";
+            btnsignin.UseVisualStyleBackColor = false;
+            btnsignin.Click += btnsignin_Click;
+            // 
+            // txtpassword
+            // 
+            txtpassword.BackColor = SystemColors.ButtonFace;
+            txtpassword.BorderStyle = BorderStyle.FixedSingle;
+            txtpassword.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtpassword.ForeColor = Color.DarkGray;
+            txtpassword.Location = new Point(34, 303);
+            txtpassword.Name = "txtpassword";
+            txtpassword.Size = new Size(329, 25);
+            txtpassword.TabIndex = 10;
+            txtpassword.Text = " at least 8 characters";
+            txtpassword.TextChanged += txtpassword_TextChanged;
+            // 
+            // lblpassword
+            // 
+            lblpassword.AutoSize = true;
+            lblpassword.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblpassword.Location = new Point(34, 282);
+            lblpassword.Name = "lblpassword";
+            lblpassword.Size = new Size(73, 20);
+            lblpassword.TabIndex = 9;
+            lblpassword.Text = "Password";
+            lblpassword.Click += lblpassword_Click;
+            // 
+            // txtyear
+            // 
+            txtyear.BackColor = SystemColors.ButtonFace;
+            txtyear.BorderStyle = BorderStyle.FixedSingle;
+            txtyear.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtyear.ForeColor = Color.DarkGray;
+            txtyear.Location = new Point(263, 237);
+            txtyear.Name = "txtyear";
+            txtyear.Size = new Size(100, 25);
+            txtyear.TabIndex = 8;
+            txtyear.Text = "         yyyy";
+            txtyear.TextChanged += txtyear_TextChanged;
+            // 
+            // txtdate
+            // 
+            txtdate.BackColor = SystemColors.ButtonFace;
+            txtdate.BorderStyle = BorderStyle.FixedSingle;
+            txtdate.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtdate.ForeColor = Color.DarkGray;
+            txtdate.Location = new Point(149, 237);
+            txtdate.Name = "txtdate";
+            txtdate.Size = new Size(100, 25);
+            txtdate.TabIndex = 7;
+            txtdate.Text = "         dd";
+            txtdate.TextChanged += txtdate_TextChanged;
+            // 
+            // txtmonth
+            // 
+            txtmonth.BackColor = SystemColors.ButtonFace;
+            txtmonth.BorderStyle = BorderStyle.FixedSingle;
+            txtmonth.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtmonth.ForeColor = Color.DarkGray;
+            txtmonth.Location = new Point(34, 237);
+            txtmonth.Name = "txtmonth";
+            txtmonth.Size = new Size(100, 25);
+            txtmonth.TabIndex = 6;
+            txtmonth.Text = "        mm";
+            // 
+            // lblbirthdate
+            // 
+            lblbirthdate.AutoSize = true;
+            lblbirthdate.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblbirthdate.Location = new Point(33, 216);
+            lblbirthdate.Name = "lblbirthdate";
+            lblbirthdate.Size = new Size(72, 20);
+            lblbirthdate.TabIndex = 5;
+            lblbirthdate.Text = "Birthdate";
+            lblbirthdate.Click += lblbirthdate_Click;
+            // 
+            // txtgmail
+            // 
+            txtgmail.BackColor = SystemColors.ButtonFace;
+            txtgmail.BorderStyle = BorderStyle.FixedSingle;
+            txtgmail.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtgmail.ForeColor = Color.DarkGray;
+            txtgmail.Location = new Point(34, 175);
+            txtgmail.Name = "txtgmail";
+            txtgmail.Size = new Size(329, 25);
+            txtgmail.TabIndex = 4;
+            txtgmail.Text = "  example@gmail.com";
+            txtgmail.TextChanged += txtgmail_TextChanged;
+            // 
+            // lblgmail
+            // 
+            lblgmail.AutoSize = true;
+            lblgmail.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblgmail.Location = new Point(34, 154);
+            lblgmail.Name = "lblgmail";
+            lblgmail.Size = new Size(48, 20);
+            lblgmail.TabIndex = 3;
+            lblgmail.Text = "Gmail";
+            lblgmail.Click += lblgmail_Click;
+            // 
+            // txtname
+            // 
+            txtname.BackColor = SystemColors.ButtonFace;
+            txtname.BorderStyle = BorderStyle.FixedSingle;
+            txtname.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point);
+            txtname.ForeColor = Color.DarkGray;
+            txtname.Location = new Point(34, 115);
+            txtname.Name = "txtname";
+            txtname.Size = new Size(329, 25);
+            txtname.TabIndex = 2;
+            txtname.Text = "  Juan Dela Cruz";
+            txtname.TextChanged += txtname_TextChanged;
+            // 
+            // lblname
+            // 
+            lblname.AutoSize = true;
+            lblname.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            lblname.Location = new Point(33, 94);
+            lblname.Name = "lblname";
+            lblname.Size = new Size(50, 20);
+            lblname.TabIndex = 1;
+            lblname.Text = "Name";
+            lblname.Click += lblname_Click;
+            // 
+            // lblcreateaccount
+            // 
+            lblcreateaccount.AutoSize = true;
+            lblcreateaccount.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point);
+            lblcreateaccount.Location = new Point(86, 30);
+            lblcreateaccount.Name = "lblcreateaccount";
+            lblcreateaccount.Size = new Size(257, 38);
+            lblcreateaccount.TabIndex = 0;
+            lblcreateaccount.Text = "Create an Account";
+            lblcreateaccount.Click += lblcreateaccount_Click;
+            // 
+            // Form2
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.PeachPuff;
+            ClientSize = new Size(1099, 682);
+            Controls.Add(panelwhite2);
+            Name = "Form2";
+            Text = "Form2";
+            panelwhite2.ResumeLayout(false);
+            panelwhite2.PerformLayout();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel panelwhite2;
+        private Label lblcreateaccount;
+        private Label lblname;
+        private TextBox txtname;
+        private Label lblgmail;
+        private TextBox txtgmail;
+        private TextBox txtmonth;
+        private Label lblbirthdate;
+        private TextBox txtyear;
+        private TextBox txtdate;
+        private Label lblpassword;
+        private TextBox txtpassword;
+        private Button btnsignin;
+        private Label lblcontinuewith;
+        private Label lblline1;
+        private Label lblline2;
+        private Label lblhaveanacc;
+        private LinkLabel linklbllogin;
+        private Label lblbycontinuing;
+        private Label lbltermsofuse;
+        private Label lbland;
+        private Label lblprivacypolicy;
+    }
+}
