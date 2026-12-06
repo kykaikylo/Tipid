@@ -351,6 +351,7 @@
             Controls.Add(panelwhite2);
             Name = "Form2";
             Text = "Form2";
+            Load += Form2_Load;
             panelwhite2.ResumeLayout(false);
             panelwhite2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureboxlogo).EndInit();
